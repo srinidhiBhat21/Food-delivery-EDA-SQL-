@@ -1,0 +1,201 @@
+partner_id,partner_name,vehicle_type,join_date
+1,Harsha Rao,Bike,2024-05-08
+2,Meera Hegde,Bike,2023-02-14
+3,Priya Kamath,Scooter,2024-01-15
+4,Suresh Gowda,Bike,2024-10-12
+5,Tejas Joshi,Scooter,2023-04-13
+6,Ramya Patel,EV Scooter,2023-09-11
+7,Deepa Shetty,Scooter,2024-04-23
+8,Nisha Reddy,Bicycle,2023-04-30
+9,Kavya Joshi,Scooter,2023-04-24
+10,Diya Gowda,Bike,2025-05-23
+11,Divya Patel,Bike,2024-12-10
+12,Nikhil Nair,Scooter,2023-07-02
+13,Manoj Patel,Bike,2025-01-03
+14,Suresh Menon,Bike,2024-02-05
+15,Sneha Nair,Scooter,2025-04-21
+16,Sneha Iyer,Bike,2023-06-24
+17,Nisha Pai,Bike,2025-04-29
+18,Arjun Bhat,Bike,2023-07-29
+19,Nikhil Gowda,Scooter,2024-08-02
+20,Tejas Bhat,Bike,2023-08-17
+21,Nisha Sharma,Scooter,2024-10-05
+22,Varun Rao,EV Scooter,2025-01-25
+23,Nikhil Joshi,Bike,2025-06-01
+24,Nisha Rao,Bike,2024-10-04
+25,Meera Bhat,EV Scooter,2024-02-26
+26,Priya Gowda,Bicycle,2023-11-08
+27,Aditya Kamath,Bike,2024-09-25
+28,Sneha Reddy,Bike,2023-01-04
+29,Divya Kamath,Scooter,2023-11-11
+30,Akash Patel,Bike,2024-07-26
+31,Diya Patel,Scooter,2024-08-07
+32,Nikhil Hegde,Bike,2024-06-05
+33,Rahul Kamath,Scooter,2024-05-31
+34,Ramya Sharma,Bike,2024-04-18
+35,Siddharth Sharma,EV Scooter,2024-06-15
+36,Varun Nair,Bike,2025-01-20
+37,Shreya Iyer,EV Scooter,2023-04-20
+38,Sneha Sharma,EV Scooter,2024-06-30
+39,Aarav Sharma,Bike,2023-01-11
+40,Lakshmi Gowda,Bike,2024-10-17
+41,Pooja Kamath,Bike,2023-01-11
+42,Ananya Bhat,Bike,2023-02-02
+43,Karthik Hegde,Bike,2024-04-14
+44,Vihaan Hegde,Bike,2024-07-20
+45,Nisha Joshi,Bike,2025-05-10
+46,Divya Bhat,Bike,2025-05-03
+47,Pranav Nair,Scooter,2025-02-27
+48,Siddharth Rao,Scooter,2024-07-06
+49,Shreya Iyer,Bike,2024-11-12
+50,Lakshmi Rao,Bike,2023-11-09
+51,Akash Pai,Scooter,2023-08-31
+52,Nisha Gowda,Scooter,2023-09-26
+53,Suresh Pai,Scooter,2023-04-19
+54,Divya Nair,Bike,2025-06-05
+55,Siddharth Rao,Bike,2024-04-02
+56,Lakshmi Nair,EV Scooter,2023-02-18
+57,Aarav Kumar,Bike,2023-12-20
+58,Manoj Hegde,EV Scooter,2024-02-17
+59,Arjun Gowda,EV Scooter,2025-03-08
+60,Nisha Nair,Scooter,2023-01-18
+61,Bhavana Nair,Bike,2023-04-10
+62,Divya Sharma,EV Scooter,2023-07-16
+63,Suresh Reddy,Bicycle,2024-11-11
+64,Ramya Joshi,Bicycle,2024-03-18
+65,Kavya Gowda,Bike,2025-02-18
+66,Meera Joshi,Scooter,2023-01-20
+67,Varun Shetty,Scooter,2023-06-15
+68,Priya Joshi,Scooter,2023-02-05
+69,Aarav Shetty,Scooter,2023-07-28
+70,Priya Nair,EV Scooter,2023-05-06
+71,Vihaan Kumar,Bike,2023-10-30
+72,Nikhil Sharma,Bike,2024-09-01
+73,Vihaan Hegde,Bike,2024-11-12
+74,Ananya Hegde,Scooter,2024-02-15
+75,Suresh Joshi,Bike,2023-11-05
+76,Vihaan Hegde,Bike,2025-03-07
+77,Rohan Shetty,Bike,2023-12-19
+78,Nisha Gowda,Bike,2024-05-04
+79,Rohan Nair,Bicycle,2025-02-25
+80,Karthik Bhat,Bicycle,2023-07-05
+81,Arjun Gowda,Bike,2023-08-30
+82,Rahul Joshi,Scooter,2024-11-06
+83,Nikhil Reddy,EV Scooter,2023-09-22
+84,Meera Sharma,Bike,2024-02-03
+85,Nikhil Iyer,Bike,2025-03-15
+86,Ananya Nair,Scooter,2024-09-07
+87,Priya Nair,Bike,2025-05-18
+88,Suresh Pai,Bike,2023-08-19
+89,Ananya Rao,Bike,2023-03-25
+90,Rohan Sharma,Bike,2023-12-23
+91,Rahul Shetty,Bike,2025-04-28
+92,Ramya Joshi,Scooter,2023-01-04
+93,Manoj Kumar,Bike,2024-11-05
+94,Karthik Shetty,Bicycle,2023-03-11
+95,Bhavana Menon,EV Scooter,2023-08-31
+96,Bhavana Kamath,Scooter,2024-10-10
+97,Kavya Reddy,Bike,2025-03-01
+98,Pranav Iyer,Scooter,2025-01-19
+99,Siddharth Gowda,Bike,2023-11-25
+100,Harsha Patel,Bike,2023-11-29
+101,Karthik Bhat,Scooter,2023-11-09
+102,Karthik Patel,EV Scooter,2023-05-24
+103,Harsha Pai,Bike,2024-02-20
+104,Arjun Iyer,Bike,2024-01-13
+105,Nisha Shetty,Bike,2023-02-26
+106,Ananya Joshi,Bike,2025-05-22
+107,Varun Rao,Bike,2024-09-05
+108,Aditya Sharma,Bike,2023-11-11
+109,Pranav Reddy,Bike,2024-01-10
+110,Varun Kumar,Bike,2023-05-25
+111,Nikhil Reddy,EV Scooter,2025-01-19
+112,Manoj Pai,Scooter,2023-04-25
+113,Suresh Kamath,EV Scooter,2023-05-02
+114,Diya Gowda,Bike,2025-04-05
+115,Shreya Reddy,Bike,2023-10-24
+116,Ramya Joshi,Scooter,2023-02-07
+117,Ananya Kumar,Bike,2024-07-01
+118,Aarav Kumar,Bike,2024-06-26
+119,Rahul Hegde,Bike,2025-03-17
+120,Aditya Menon,Bike,2025-04-25
+121,Varun Iyer,EV Scooter,2023-07-06
+122,Priya Joshi,Bike,2024-04-30
+123,Pooja Iyer,EV Scooter,2025-04-11
+124,Bhavana Iyer,Bike,2025-03-24
+125,Karthik Reddy,Scooter,2023-07-21
+126,Aarav Sharma,EV Scooter,2024-03-21
+127,Karthik Nair,Scooter,2023-11-17
+128,Karthik Shetty,Bike,2023-11-10
+129,Priya Nair,EV Scooter,2023-08-06
+130,Bhavana Nair,Scooter,2024-05-09
+131,Lakshmi Kamath,EV Scooter,2023-02-21
+132,Arjun Iyer,Scooter,2023-04-20
+133,Diya Hegde,Scooter,2023-07-12
+134,Nikhil Sharma,EV Scooter,2024-05-23
+135,Aditya Menon,Bike,2025-01-30
+136,Sneha Joshi,Bike,2025-04-08
+137,Sneha Gowda,Bicycle,2023-11-14
+138,Siddharth Kumar,EV Scooter,2023-05-20
+139,Shreya Gowda,Scooter,2024-01-21
+140,Varun Kamath,Bike,2023-12-16
+141,Vihaan Gowda,Scooter,2024-08-22
+142,Lakshmi Rao,Scooter,2023-04-25
+143,Vihaan Iyer,Scooter,2023-12-15
+144,Meera Kumar,Scooter,2024-06-28
+145,Tejas Kumar,EV Scooter,2024-12-01
+146,Harsha Nair,Bike,2024-12-22
+147,Aditya Iyer,Scooter,2024-11-10
+148,Pooja Sharma,EV Scooter,2023-06-24
+149,Varun Sharma,Bike,2025-01-23
+150,Pooja Kamath,Scooter,2024-09-26
+151,Deepa Joshi,EV Scooter,2024-09-21
+152,Manoj Reddy,Scooter,2024-03-24
+153,Karthik Iyer,EV Scooter,2024-01-15
+154,Suresh Kamath,EV Scooter,2023-12-03
+155,Varun Menon,Scooter,2025-02-11
+156,Pooja Bhat,Bicycle,2025-01-29
+157,Arjun Pai,Scooter,2023-07-03
+158,Rohan Shetty,Bike,2024-08-20
+159,Kavya Menon,Scooter,2024-11-07
+160,Tejas Patel,EV Scooter,2025-05-08
+161,Aditya Pai,Bike,2024-06-25
+162,Divya Kumar,Scooter,2025-05-30
+163,Kavya Joshi,Bike,2023-01-15
+164,Bhavana Nair,EV Scooter,2024-06-25
+165,Nikhil Joshi,Bicycle,2023-12-03
+166,Lakshmi Shetty,EV Scooter,2025-03-24
+167,Bhavana Kumar,Bike,2025-02-17
+168,Ramya Bhat,Scooter,2024-02-05
+169,Pooja Shetty,Bike,2025-01-13
+170,Rahul Patel,Bike,2024-06-24
+171,Pooja Nair,EV Scooter,2025-05-19
+172,Divya Shetty,EV Scooter,2024-08-14
+173,Siddharth Gowda,Bicycle,2024-05-18
+174,Suresh Iyer,Bike,2023-12-11
+175,Shreya Rao,EV Scooter,2023-01-24
+176,Manoj Kamath,Scooter,2025-06-06
+177,Suresh Menon,Scooter,2025-05-16
+178,Karthik Pai,Bike,2024-04-24
+179,Shreya Rao,Bike,2023-06-01
+180,Divya Pai,Bike,2024-03-09
+181,Shreya Kumar,Bike,2025-03-19
+182,Diya Shetty,Scooter,2024-11-03
+183,Ananya Menon,Scooter,2025-02-07
+184,Aarav Kamath,Scooter,2025-02-05
+185,Aarav Kamath,EV Scooter,2023-11-23
+186,Rahul Bhat,Scooter,2023-01-21
+187,Manoj Menon,Bike,2024-08-12
+188,Siddharth Kamath,Scooter,2023-01-11
+189,Siddharth Pai,Scooter,2025-05-23
+190,Shreya Reddy,Bike,2024-10-23
+191,Ramya Nair,Bike,2023-09-07
+192,Manoj Hegde,Bike,2023-03-02
+193,Harsha Iyer,Bike,2024-07-01
+194,Lakshmi Shetty,EV Scooter,2025-01-04
+195,Arjun Rao,Bike,2023-03-04
+196,Tejas Bhat,Bike,2025-01-01
+197,Kavya Kumar,Bike,2023-12-18
+198,Bhavana Menon,EV Scooter,2024-06-27
+199,Meera Kumar,Bike,2024-02-16
+200,Rohan Joshi,Bike,2023-08-11

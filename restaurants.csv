@@ -1,0 +1,151 @@
+restaurant_id,restaurant_name,cuisine,area,rating,avg_cost_for_two
+1,Nammura Dum Biryani,Biryani,Koramangala,3.7,320
+2,Urban Biryani Mahal,Biryani,Koramangala,3.5,410
+3,The Darshini,South Indian,Indiranagar,3.5,280
+4,The Waffle Co,Desserts,Jayanagar,4.2,340
+5,Urban Biryani House,Biryani,BTM Layout,4.1,430
+6,Green Biryani House,Biryani,Malleshwaram,4.3,320
+7,Hot Grill,Burgers,Indiranagar,3.7,280
+8,Hot Tiffin Centre,South Indian,Marathahalli,3.7,330
+9,The Burger Joint,Burgers,Marathahalli,4.3,350
+10,The Grill,Burgers,BTM Layout,4.5,290
+11,Little Udupi Grand,South Indian,Marathahalli,3.7,310
+12,The Punjabi Kitchen,North Indian,Whitefield,3.2,530
+13,Little Malabar Kitchen,Kerala,Hebbal,4.1,290
+14,Hot Punjabi Kitchen,North Indian,Marathahalli,4.1,390
+15,Urban Wok,Chinese,Whitefield,3.9,320
+16,Big Biryani House,Biryani,Malleshwaram,4.1,490
+17,Urban Pizza Point,Pizza,BTM Layout,4.7,770
+18,Golden Noodle Bar,Chinese,Marathahalli,4.4,500
+19,Nammura Dragon Bowl,Chinese,Indiranagar,4.0,550
+20,Urban Dhaba,North Indian,Hebbal,3.8,670
+21,Spice Noodle Bar,Chinese,HSR Layout,3.6,560
+22,Hot Salad Co,Healthy Bowls,Electronic City,4.9,640
+23,Urban Burger Joint,Burgers,Koramangala,4.0,290
+24,Nammura Brew Cafe,Cafe,Whitefield,3.6,330
+25,Little Darshini,South Indian,Jayanagar,4.5,220
+26,Little Patty Lab,Burgers,Koramangala,4.2,300
+27,Nammura Wok,Chinese,Marathahalli,4.6,460
+28,Royal Udupi Grand,South Indian,Koramangala,3.2,310
+29,Royal Tandoor,North Indian,Indiranagar,4.1,640
+30,Spice Dragon Bowl,Chinese,Electronic City,3.4,500
+31,Hot Biryani House,Biryani,BTM Layout,4.3,430
+32,Golden Wok,Chinese,Koramangala,3.1,490
+33,Nammura Patty Lab,Burgers,BTM Layout,3.9,390
+34,The Udupi Grand,South Indian,HSR Layout,4.5,270
+35,Urban Darshini,South Indian,Koramangala,4.0,220
+36,Urban Noodle Bar,Chinese,Koramangala,4.0,450
+37,Spice Burger Joint,Burgers,HSR Layout,4.0,480
+38,Green Pizza Point,Pizza,Whitefield,3.8,640
+39,Green Burger Joint,Burgers,Indiranagar,3.6,290
+40,Little Wok,Chinese,Koramangala,3.8,450
+41,Urban Waffle Co,Desserts,Koramangala,3.7,410
+42,Big Grill,Burgers,BTM Layout,3.5,400
+43,The Noodle Bar,Chinese,BTM Layout,4.9,530
+44,Golden Burger Joint,Burgers,Koramangala,3.6,270
+45,Nammura Waffle Co,Desserts,BTM Layout,4.4,370
+46,Royal Burger Joint,Burgers,Koramangala,4.9,260
+47,Nammura Fit Bowl,Healthy Bowls,HSR Layout,4.1,630
+48,Golden Waffle Co,Desserts,Koramangala,3.7,220
+49,Big Dum Biryani,Biryani,BTM Layout,3.7,450
+50,Golden Darshini,South Indian,Whitefield,4.2,210
+51,Green Bistro,Cafe,HSR Layout,4.3,320
+52,Nammura Tandoor,North Indian,Indiranagar,4.0,420
+53,Green Slice Co,Pizza,Hebbal,3.5,610
+54,Hot Biryani Mahal,Biryani,HSR Layout,3.8,490
+55,Nammura Darshini,South Indian,Whitefield,4.4,180
+56,Spice Darshini,South Indian,Jayanagar,4.1,260
+57,Green Patty Lab,Burgers,HSR Layout,4.0,320
+58,Big Pizza Point,Pizza,Electronic City,4.2,680
+59,Golden Tiffin Centre,South Indian,Hebbal,3.8,310
+60,Golden Bistro,Cafe,Indiranagar,3.7,540
+61,Golden Ice Cream Lab,Desserts,BTM Layout,4.4,260
+62,Golden Slice Co,Pizza,Jayanagar,4.4,540
+63,Golden Pizzeria,Pizza,BTM Layout,3.4,660
+64,Royal Biryani Mahal,Biryani,HSR Layout,3.9,450
+65,Little Pizza Point,Pizza,BTM Layout,4.9,640
+66,Big Ice Cream Lab,Desserts,Marathahalli,3.5,270
+67,Spice Dhaba,North Indian,Whitefield,4.7,370
+68,Little Dhaba,North Indian,Whitefield,4.0,460
+69,Nammura Salad Co,Healthy Bowls,Whitefield,3.9,510
+70,Urban Sweet Tooth,Desserts,Koramangala,4.6,210
+71,Hot Darshini,South Indian,Indiranagar,3.3,300
+72,Little Tiffin Centre,South Indian,Marathahalli,3.7,330
+73,Hot Slice Co,Pizza,BTM Layout,4.2,770
+74,Big Malabar Kitchen,Kerala,Hebbal,4.5,300
+75,The Pizzeria,Pizza,HSR Layout,4.0,530
+76,Green Darshini,South Indian,Koramangala,4.4,210
+77,Nammura Pizzeria,Pizza,Indiranagar,4.3,770
+78,The Dhaba,North Indian,HSR Layout,3.8,450
+79,The Tandoor,North Indian,BTM Layout,4.3,600
+80,Green Noodle Bar,Chinese,Marathahalli,4.2,290
+81,Nammura Ice Cream Lab,Desserts,Marathahalli,3.9,290
+82,Royal Pizzeria,Pizza,Malleshwaram,3.8,690
+83,Nammura Burger Joint,Burgers,Marathahalli,4.3,330
+84,Hot Dum Biryani,Biryani,Whitefield,4.4,420
+85,Nammura Noodle Bar,Chinese,Indiranagar,4.6,340
+86,The Wok,Chinese,Koramangala,3.3,320
+87,Spice Udupi Grand,South Indian,Whitefield,3.8,250
+88,Royal Coffee House,Cafe,Marathahalli,3.4,360
+89,Hot Dragon Bowl,Chinese,Malleshwaram,4.0,300
+90,Royal Darshini,South Indian,Hebbal,3.7,210
+91,Hot Tandoor,North Indian,Indiranagar,4.1,360
+92,Urban Tandoor,North Indian,HSR Layout,3.3,370
+93,Hot Appam House,Kerala,Koramangala,4.3,410
+94,Urban Punjabi Kitchen,North Indian,Koramangala,3.1,480
+95,Green Dragon Bowl,Chinese,Electronic City,3.7,550
+96,Little Green Kitchen,Healthy Bowls,BTM Layout,3.6,580
+97,Green Salad Co,Healthy Bowls,Malleshwaram,3.5,460
+98,Green Punjabi Kitchen,North Indian,BTM Layout,3.5,430
+99,Little Brew Cafe,Cafe,Indiranagar,4.1,470
+100,Urban Brew Cafe,Cafe,HSR Layout,3.6,330
+101,Nammura Malabar Kitchen,Kerala,Electronic City,3.6,540
+102,Little Burger Joint,Burgers,BTM Layout,4.3,360
+103,Spice Sweet Tooth,Desserts,Hebbal,4.1,240
+104,Big Wok,Chinese,Indiranagar,4.1,380
+105,Green Grill,Burgers,Malleshwaram,3.6,470
+106,Royal Dragon Bowl,Chinese,HSR Layout,3.6,290
+107,The Pizza Point,Pizza,Hebbal,4.1,680
+108,Urban Grill,Burgers,HSR Layout,4.2,460
+109,Little Sweet Tooth,Desserts,Whitefield,4.1,290
+110,Nammura Punjabi Kitchen,North Indian,Indiranagar,4.2,390
+111,Golden Tandoor,North Indian,Hebbal,4.3,670
+112,Royal Ice Cream Lab,Desserts,Jayanagar,3.7,250
+113,Golden Malabar Kitchen,Kerala,Koramangala,3.2,420
+114,Big Noodle Bar,Chinese,Jayanagar,4.3,370
+115,Royal Dhaba,North Indian,BTM Layout,4.4,620
+116,Spice Grill,Burgers,Electronic City,4.0,320
+117,Little Waffle Co,Desserts,Indiranagar,4.0,300
+118,The Patty Lab,Burgers,Indiranagar,4.6,470
+119,Green Wok,Chinese,Koramangala,4.3,510
+120,Nammura Biryani Mahal,Biryani,Electronic City,3.8,360
+121,Spice Pizzeria,Pizza,Malleshwaram,3.6,590
+122,The Dum Biryani,Biryani,Indiranagar,4.7,530
+123,Hot Green Kitchen,Healthy Bowls,Indiranagar,3.8,550
+124,Golden Biryani Mahal,Biryani,Jayanagar,4.7,520
+125,Big Pizzeria,Pizza,Marathahalli,4.5,510
+126,Spice Green Kitchen,Healthy Bowls,Koramangala,4.1,710
+127,Spice Biryani Mahal,Biryani,Whitefield,3.8,450
+128,Royal Wok,Chinese,Electronic City,4.2,310
+129,Big Udupi Grand,South Indian,HSR Layout,4.3,200
+130,Royal Salad Co,Healthy Bowls,Marathahalli,4.1,450
+131,Little Coffee House,Cafe,Marathahalli,3.7,480
+132,Green Ice Cream Lab,Desserts,Whitefield,3.7,410
+133,Golden Udupi Grand,South Indian,Koramangala,4.3,230
+134,Hot Dhaba,North Indian,Electronic City,4.3,500
+135,Spice Biryani House,Biryani,Koramangala,4.1,400
+136,Spice Slice Co,Pizza,Electronic City,4.3,810
+137,Hot Bistro,Cafe,Marathahalli,4.1,460
+138,Green Green Kitchen,Healthy Bowls,BTM Layout,3.9,760
+139,Big Dhaba,North Indian,Indiranagar,3.7,610
+140,Green Dum Biryani,Biryani,Koramangala,3.6,530
+141,Royal Punjabi Kitchen,North Indian,Jayanagar,4.6,420
+142,Royal Tiffin Centre,South Indian,Marathahalli,3.7,220
+143,The Bistro,Cafe,Jayanagar,3.8,370
+144,Hot Wok,Chinese,BTM Layout,3.1,440
+145,Royal Slice Co,Pizza,Indiranagar,3.5,610
+146,Big Dragon Bowl,Chinese,Indiranagar,4.4,410
+147,Big Punjabi Kitchen,North Indian,Hebbal,4.2,420
+148,Hot Burger Joint,Burgers,Koramangala,4.0,380
+149,The Dragon Bowl,Chinese,BTM Layout,4.4,520
+150,Nammura Pizza Point,Pizza,Malleshwaram,3.7,730
